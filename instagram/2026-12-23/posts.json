@@ -1,5 +1,17 @@
 [
  {
+  "tipo": "carrossel",
+  "hora": "11h55",
+  "imagens": [
+   "pl-1.jpg",
+   "pl-2.jpg",
+   "pl-3.jpg",
+   "pl-4.jpg"
+  ],
+  "nome": "Plano alimentar com IA",
+  "cap": "E você? Seu aluno vive perguntando o que comer? 👇 Comenta aí.\n\nNo TreinoFlow, o aplicativo feito pra personal trainer, você escolhe como montar o plano alimentar: a IA monta tudo (refeições, alimentos e quantidades) e você revisa. O plano chega no portal do aluno, com a meta de calorias e os macros do dia, refeição por refeição, e ele ainda baixa o PDF.\n\nConteúdo orientativo: não substitui o nutricionista.\n\nArrasta pro lado 👉\n\n💚 Já usa? Indica um colega e ganha 1 mês grátis\n👉 90% OFF no 1º ano, com 7 dias de garantia: link na bio\n\n#personaltrainerbrasil #personalonline #educadorfisico #gestaodealunos"
+ },
+ {
   "tipo": "reels",
   "hora": "12h",
   "video": "app-plano.mp4",
